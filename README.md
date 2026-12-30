@@ -2,7 +2,7 @@
 
 ![Murder Mystery](images/thumbnail-pink-girl.png)
 
-A pink, lavender and blood-red murder mystery for Roblox, for 1 to 3 players.
+A pink, lavender and blood-red murder mystery for Roblox, for 1 to 4 players.
 
 **The King Is Dead.** King Hollis of Rosewood is found dead in the study of Rosewood Castle at 8:10 PM. Princess Rosalind has opened the royal case file to the Niku Club. Search the castle, check the body, read the forensic reports, question the six members of the royal court, and name the killer. Each player gets one accusation.
 
@@ -12,7 +12,7 @@ A pink, lavender and blood-red murder mystery for Roblox, for 1 to 3 players.
 - **Evidence:** press R at a glowing spot or click the object itself. Checking the body (E) opens the autopsy report.
 - **Suspects:** press E on a suspect to open their profile, then ASK A QUESTION. Every answer is saved in your notes bag.
 - **Accusation:** one per player. The full solution is revealed when everyone has accused or the 20 minutes run out.
-- **Rooms:** create a private room and send your friends the 5-character code.
+- **Rooms:** every case is a private server. Press PLAY to open your room, then send your friends its 5-character code. Only people with the code can join, up to 4 per room.
 
 ## Files
 
